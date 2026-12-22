@@ -4,3 +4,6 @@
 
 import dotenv from 'dotenv';
 dotenv.config();
+
+// cluster => database => collection => document
+
