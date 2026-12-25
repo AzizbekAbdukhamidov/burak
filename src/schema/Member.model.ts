@@ -23,7 +23,7 @@ const memberSchema = new Schema({
     },
 
     memberPhone: {
-        type: Number,
+        type: String,
         index: { unique: true, sparse: true },
         required: true,
     },
