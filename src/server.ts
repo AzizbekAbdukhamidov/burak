@@ -1,5 +1,5 @@
 // Architectural pattern: MVC, DI, MVP
-// Design pattern: Middleware, Decotar
+// Design pattern: Middleware, Decorator
 // cluster => database => collection => document
 import dotenv from 'dotenv';
 dotenv.config();
