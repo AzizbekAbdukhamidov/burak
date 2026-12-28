@@ -1,14 +1,48 @@
+/* Project Standards:
+- Logging standards
+- Naming standards
+    function, method, variable => CAMEL  goHome
+    class, => PASCAL                     MemberService
+    folder => KEBAB                      
+    css => SNAKE                         button_style
+- Error handling
+
+*/
+
+
+
+
+
+
+
+
+//TASK O
+
+function calculateSumOfNumbers(numbers: any[]): number {
+    let total = 0;
+
+    for (let i = 0; i < numbers.length; i++) {
+        if (typeof numbers[i] === 'number') {
+            total += numbers[i];
+        }
+    }
+    return total;
+}
+
+console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]));
+
+
 //TASK N
 
-function palindromCheck(a: string) {
-    const splitWord = a.split("").reverse().join("");
-    if (a === splitWord) {
-        return true;
-    } else {
-        return false;
-    }
-}
-console.log(palindromCheck("dad"));
+// function palindromCheck(a: string) {
+//     const splitWord = a.split("").reverse().join("");
+//     if (a === splitWord) {
+//         return true;
+//     } else {
+//         return false;
+//     }
+// }
+// console.log(palindromCheck("dad"));
 
 //TASK M
 // function getSquareNumbers(arr: number[]) {
