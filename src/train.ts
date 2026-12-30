@@ -14,26 +14,30 @@
     GraphQL Api
     ...
 */
+//TASK P
 
+function objectToArray(object: any) {
+    return Object.entries(object);
+}
 
-
+console.log(objectToArray(({ a: 10, b: 20 })));
 
 
 
 //TASK O
 
-function calculateSumOfNumbers(numbers: any[]): number {
-    let total = 0;
+// function calculateSumOfNumbers(numbers: any[]): number {
+//     let total = 0;
 
-    for (let i = 0; i < numbers.length; i++) {
-        if (typeof numbers[i] === 'number') {
-            total += numbers[i];
-        }
-    }
-    return total;
-}
+//     for (let i = 0; i < numbers.length; i++) {
+//         if (typeof numbers[i] === 'number') {
+//             total += numbers[i];
+//         }
+//     }
+//     return total;
+// }
 
-console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]));
+// console.log(calculateSumOfNumbers([10, '10', { son: 10 }, true, 35]));
 
 
 //TASK N
