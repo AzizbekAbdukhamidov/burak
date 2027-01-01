@@ -3,26 +3,31 @@
 - Naming standards
     function, method, variable => CAMEL  goHome
     class, => PASCAL                     MemberService
-    folder, file => KEBAB                      
+    folder, file => KEBAB
     css => SNAKE                         button_style
 - Error handling
 */
 
-/* 
+/*
     Traditional Api
     Rest Api
     GraphQL Api
     ...
 */
+
+/*
+    Traditional FD => BSSR (Admin) => EJS
+    Modern FD      => SPA (User) => REACT
+
+*/
+
 //TASK P
 
-function objectToArray(object: any) {
-    return Object.entries(object);
-}
+// function objectToArray(object: any) {
+//     return Object.entries(object);
+// }
 
-console.log(objectToArray(({ a: 10, b: 20 })));
-
-
+// console.log(objectToArray(({ a: 10, b: 20 })));
 
 //TASK O
 
