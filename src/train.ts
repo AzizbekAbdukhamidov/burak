@@ -21,6 +21,18 @@
 
 */
 
+//TASK Q
+
+function hasProperty(obj: object, str: string): boolean {
+    if (str in obj) {
+        return true;
+    } else {
+        return false;
+    }
+}
+console.log(hasProperty({ name: "BMW", model: "M3" }, "model"));
+console.log(hasProperty({ name: "BMW", model: "M3" }, "year"));
+
 //TASK P
 
 // function objectToArray(object: any) {
